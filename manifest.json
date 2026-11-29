@@ -1,0 +1,46 @@
+{
+  "manifest_version": 2,
+  "name": "Skribbl Solver",
+  "version": "1.0.0",
+  "description": "Word suggestions for skribbl.io from revealed letter hints. Multiple languages, fully local.",
+  "author": "lionrealone",
+  "homepage_url": "https://github.com/lionrealone/skribbl-solver",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "browser_action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    },
+    "default_title": "Skribbl Solver"
+  },
+  "permissions": [
+    "storage",
+    "*://skribbl.io/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://skribbl.io/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    "words/en.json",
+    "words/de.json",
+    "words/es.json",
+    "words/fr.json",
+    "words/ko.json",
+    "words/catalog.json",
+    "icons/icon48.png"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "skribbl-solver@lionrealone.github",
+      "strict_min_version": "109.0"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+*.xpi
+.web-extension-id
+node_modules/
+.env
+.env.*
+*.zip
+.idea/
+.vscode/

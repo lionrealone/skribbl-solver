@@ -1,0 +1,32 @@
+[
+  {
+    "code": "en",
+    "label": "English",
+    "file": "words/en.json",
+    "count": 3692
+  },
+  {
+    "code": "de",
+    "label": "German",
+    "file": "words/de.json",
+    "count": 3978
+  },
+  {
+    "code": "es",
+    "label": "Spanish",
+    "file": "words/es.json",
+    "count": 2338
+  },
+  {
+    "code": "fr",
+    "label": "French",
+    "file": "words/fr.json",
+    "count": 3788
+  },
+  {
+    "code": "ko",
+    "label": "Korean",
+    "file": "words/ko.json",
+    "count": 2248
+  }
+]
